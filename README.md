@@ -4,16 +4,6 @@
 
 ---
 
-## 📸 Visual Overview
-
-![SahaayNet Dashboard](./public/docs/dashboard.png)
-*Figure 1: The SahaayNet Dashboard - A unified interface for diverse social causes.*
-
-![Voice Assistant UI](./public/docs/voice_assistant.png)
-*Figure 2: Inclusive AI - Multilingual Voice Assistant for enhanced accessibility.*
-
----
-
 ## 🎯 The Problem & Our Solution
 
 ### The Problem
@@ -96,4 +86,4 @@ We welcome contributors who share our vision of a more helpful world. Please che
 
 ---
 
-*Developed for the Google Solution Challenge.*
+
